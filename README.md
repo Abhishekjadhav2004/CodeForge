@@ -99,34 +99,8 @@ Analytics	GET	/analytics/me	Personal stats	✅
 AI Tutor	POST	/ai/hint	Get hint / complexity guidance	✅
 Videos	GET	/videos?topic=	YouTube lectures for a topic	✅
 Studio	POST	/studio/create	Create collaboration room	✅
-
 Socket.io events: join-room, leave-room, code-change, code-update, chat-message, user-joined, user-left
 
-✏️ Match these routes to your actual route files.
-
-📁 Project Structure
-codeforge/
-├── client/                     # React frontend
-│   ├── public/
-│   └── src/
-│       ├── components/         # Reusable UI (Navbar, Editor, ProblemCard...)
-│       ├── pages/              # Login, Dashboard, Problems, Studio...
-│       ├── context/            # AuthContext
-│       ├── hooks/              # Custom hooks
-│       ├── services/           # Axios API calls
-│       └── App.jsx
-├── server/                     # Node + Express backend
-│   ├── config/                 # DB, passport, env config
-│   ├── controllers/
-│   ├── middleware/             # auth, validate, errorHandler
-│   ├── models/                 # Mongoose schemas
-│   ├── routes/
-│   ├── services/               # AI, YouTube logic
-│   ├── sockets/                # Studio socket handlers
-│   ├── tests/
-│   └── server.js
-├── .env.example
-└── README.md
 
 ⚙️ Setup & Installation
 Prerequisites
@@ -233,24 +207,6 @@ API testing
 
 All endpoints were tested with Postman (collection in /docs/postman), verifying status codes, response bodies and corresponding MongoDB documents.
 
-Automated tests (optional but recommended)
-bash
-cd server
-npm test           # Jest + Supertest for auth and problem APIs
-Bugs found & fixed
-Bug	Cause	Fix
-<describe a real bug>	<cause>	<fix>
-📸 Screenshots
-Page	Screenshot
-Landing / Login	![Login](docs/screenshots/login.png)
-Problem List	![Problems](docs/screenshots/problems.png)
-Code Editor	![Editor](docs/screenshots/editor.png)
-AI Tutor	![AI](docs/screenshots/ai-tutor.png)
-Dashboard	![Dashboard](docs/screenshots/dashboard.png)
-Leaderboard	![Leaderboard](docs/screenshots/leaderboard.png)
-CodeForge Studio	![Studio](docs/screenshots/studio.png)
-
-🎥 Demo video: <YouTube/Drive link – 2 to 3 minutes>
 
 🤖 AI Development Experience (Code0)
 
